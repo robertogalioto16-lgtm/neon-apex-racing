@@ -39,7 +39,34 @@ function portal(t,color,label){const f=frameAt(t),group=new THREE.Group();group.
 const portals=[portal(.19,0x18dfff,'HYPERLOOP 01'),portal(.47,0xff48b8,'WORMHOLE'),portal(.78,0x9d78ff,'HYPERLOOP 02')];
 // Black holes with dark event horizons, accretion disks and orbiting plasma.
 function blackHole(t){const f=frameAt(t),g=new THREE.Group();g.position.copy(f.p).addScaledVector(f.right,28).addScaledVector(f.up,4);const hole=new THREE.Mesh(new THREE.SphereGeometry(8,64,48),new THREE.MeshBasicMaterial({color:0x000005}));g.add(hole);const disk=new THREE.Mesh(new THREE.TorusGeometry(13,2.4,24,128),new THREE.MeshStandardMaterial({color:0xff7a31,emissive:0xff3c0b,emissiveIntensity:3.2,metalness:.3,roughness:.25}));disk.rotation.x=Math.PI/2.5;g.add(disk);const disk2=new THREE.Mesh(new THREE.TorusGeometry(17,.55,12,128),new THREE.MeshBasicMaterial({color:0x56cfff}));disk2.rotation.x=Math.PI/2.5;g.add(disk2);const halo=new THREE.Mesh(new THREE.SphereGeometry(10,48,32),new THREE.MeshBasicMaterial({color:0x7347ff,transparent:true,opacity:.13,side:THREE.BackSide}));g.add(halo);const l=new THREE.PointLight(0xff612a,220,150);g.add(l);scene.add(g);return {g,disk,disk2,t}}
+
 const holes=[blackHole(.34),blackHole(.67),blackHole(.91)];
+// Massive distant warship: a recognizable capital-ship silhouette looming over the open starfield.
+function dreadnought(t,side,color){
+ const f=frameAt(t),g=new THREE.Group();
+ g.position.copy(f.p).addScaledVector(f.right,side*92).addScaledVector(f.up,42);
+ g.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),f.tangent);
+ const armor=new THREE.MeshStandardMaterial({color:0x303b50,metalness:.86,roughness:.36});
+ const lit=new THREE.MeshBasicMaterial({color});
+ const wedge=new THREE.Mesh(new THREE.ConeGeometry(19,104,4),armor);wedge.rotation.x=-Math.PI/2;g.add(wedge);
+ const deck=new THREE.Mesh(new THREE.BoxGeometry(18,4,43),armor);deck.position.set(0,5,8);g.add(deck);
+ const bridge=new THREE.Mesh(new THREE.BoxGeometry(8,8,12),armor);bridge.position.set(0,10,14);g.add(bridge);
+ for(let i=0;i<5;i++){const tower=new THREE.Mesh(new THREE.BoxGeometry(2.2,2.5,8),armor);tower.position.set((i-2)*3.2,3,25+i*2);g.add(tower)}
+ for(const x of [-9,-3,3,9]){const engine=new THREE.Mesh(new THREE.SphereGeometry(1.7,20,14),lit);engine.position.set(x,0,48);g.add(engine);const glow=new THREE.PointLight(color,45,65);glow.position.copy(engine.position);g.add(glow)}
+ scene.add(g);return g;
+}
+const warships=[dreadnought(.56,-1,0x39bfff),dreadnought(.86,1,0xff4b9b)];
+// A colossal orbital ring station, far off the flight path.
+const stationFrame=frameAt(.79),station=new THREE.Group();
+station.position.copy(stationFrame.p).addScaledVector(stationFrame.right,-125).addScaledVector(stationFrame.up,18);
+station.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),stationFrame.tangent);
+const stationRing=new THREE.Mesh(new THREE.TorusGeometry(42,2.1,16,128),new THREE.MeshStandardMaterial({color:0x607a9c,metalness:.9,roughness:.24,emissive:0x0b2548,emissiveIntensity:.7}));
+station.add(stationRing);
+const stationCore=new THREE.Mesh(new THREE.SphereGeometry(13,32,24),new THREE.MeshStandardMaterial({color:0x1d3858,metalness:.8,roughness:.3}));
+station.add(stationCore);
+for(let i=0;i<16;i++){const a=i*Math.PI/8;const module=new THREE.Mesh(new THREE.BoxGeometry(5,3,9),new THREE.MeshStandardMaterial({color:0x42546d,metalness:.8,roughness:.3}));module.position.set(Math.cos(a)*43,Math.sin(a)*43,0);station.add(module)}
+scene.add(station);
+
 // Player craft: unmistakable four-engine space interceptor, viewed close from the chase camera.
 const car=new THREE.Group();
 const hullMat=new THREE.MeshPhysicalMaterial({color:0x9aa9bd,metalness:.88,roughness:.24,clearcoat:1});
