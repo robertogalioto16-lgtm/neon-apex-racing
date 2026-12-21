@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#02030a;color:#eaf6ff;font-family:Inter,system-ui,sans-serif}canvas{display:block}.hud{position:fixed;inset:0;pointer-events:none}.top{position:absolute;top:17px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.brand{font-weight:950;letter-spacing:.2em;text-shadow:0 0 22px #00d9ff}.stats{display:flex;gap:8px}.stat{padding:9px 13px;border:1px solid #9deaff33;border-radius:12px;background:#030815bb;backdrop-filter:blur(12px);text-align:right;min-width:82px}.stat small{display:block;color:#89a9c5;font-size:9px;letter-spacing:.15em}.stat b{font-size:20px;font-variant-numeric:tabular-nums}.leftinfo{position:absolute;top:82px;left:18px;padding:10px 13px;border:1px solid #7aeaff33;border-radius:12px;background:#030815bb;font-size:11px;line-height:1.9;letter-spacing:.08em;color:#9ebbd4}.leftinfo b{color:#fff}.weaponbar{position:absolute;right:18px;bottom:54px;display:flex;gap:8px;pointer-events:auto}.weaponbar button{padding:10px 13px;border:1px solid #70eaff66;background:#061426dd;color:#eafaff;font-size:10px}.weaponbar button span{display:block;color:#77dff5;font-size:9px;margin-top:3px}.hint{position:absolute;bottom:17px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#9ebbd4;font-size:11px;text-shadow:0 2px 8px #000}.panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(90vw,560px);padding:30px;text-align:center;border:1px solid #5be9ff55;border-radius:22px;background:linear-gradient(145deg,#09182cee,#030611f2);box-shadow:0 25px 100px #000d,0 0 55px #00dfff1b;pointer-events:auto}.panel h1{font-size:clamp(28px,6vw,52px);letter-spacing:.12em;margin:0 0 10px}.panel p{color:#a8bfd5;line-height:1.6;margin:8px 0 22px}button{border:0;border-radius:12px;padding:14px 28px;background:linear-gradient(100deg,#00d9ff,#7a69ff);font-weight:950;letter-spacing:.12em;color:#020712;cursor:pointer}.touch{display:none;position:fixed;bottom:25px;left:0;right:0;justify-content:space-between;padding:0 18px;pointer-events:none}.touchgroup{display:flex;gap:10px}.touch button{width:58px;height:58px;padding:0;border:1px solid #a9edff66;background:#061426cc;color:white;font-size:22px;pointer-events:auto;touch-action:none}@media(pointer:coarse){.touch{display:flex}.hint{bottom:96px}}@media(max-width:600px){.top{top:9px;left:9px;right:9px}.stat{min-width:62px;padding:7px}.stat b{font-size:16px}.leftinfo{top:67px;left:9px}}
 </style></head><body>
-<div class="hud"><div class="top"><div class="brand">✦ NEON APEX / EVENT HORIZON</div><div class="stats"><div class="stat"><small>VELOCITÀ</small><b><span id="speed">0</span><small style="display:inline"> KM/H</small></b></div><div class="stat"><small>PUNTEGGIO</small><b id="score">00000</b></div><div class="stat"><small>GIRO</small><b id="lap">1/3</b></div><div class="stat"><small>POSIZIONE</small><b id="position">6/6</b></div><div class="stat"><small>RECORD</small><b id="best">00000</b></div></div></div><div class="leftinfo">DRIFT <b id="drift">OFF</b><br>NITRO <b id="nitro">100%</b><br>SCUDI <b id="shields">3</b><br>SETTORE <b id="sector">01 · NEBULA</b></div><div class="hint">A/D sterza · W/S accelera/frena · SPAZIO derapata · SHIFT nitro · J laser · K missili · L impulso EMP</div><div class="weaponbar"><button id="laserBtn">⚡ LASER <span>J · RAPIDO</span></button><button id="missileBtn">🚀 MISSILI <span>K · 5 COLPI</span></button><button id="empBtn">◉ EMP <span>L · 2 CARICHE</span></button></div><div class="panel" id="panel"><h1>GALACTIC GRAND PRIX</h1><p>Una gara interstellare a <b>3 giri</b>, sei piloti e combattimento ravvicinato.<br>Abbatti i rivali con cannoni laser, missili a ricerca e impulsi EMP. Taglia i portali hyperloop e conquista il podio.</p><button id="start">INIZIA LA GARA</button></div></div>
+<div class="hud"><div class="top"><div class="brand">✦ NEON APEX / GALACTIC FRONTIER</div><div class="stats"><div class="stat"><small>VELOCITÀ</small><b><span id="speed">0</span><small style="display:inline"> KM/H</small></b></div><div class="stat"><small>PUNTEGGIO</small><b id="score">00000</b></div><div class="stat"><small>GIRO</small><b id="lap">1/3</b></div><div class="stat"><small>POSIZIONE</small><b id="position">6/6</b></div><div class="stat"><small>RECORD</small><b id="best">00000</b></div></div></div><div class="leftinfo">DRIFT <b id="drift">OFF</b><br>NITRO <b id="nitro">100%</b><br>SCUDI <b id="shields">3</b><br>SETTORE <b id="sector">01 · NEBULA</b></div><div class="hint">A/D sterza · W/S accelera/frena · SPAZIO derapata · SHIFT nitro · J laser · K missili · L impulso EMP</div><div class="weaponbar"><button id="laserBtn">⚡ LASER <span>J · RAPIDO</span></button><button id="missileBtn">🚀 MISSILI <span>K · 5 COLPI</span></button><button id="empBtn">◉ EMP <span>L · 2 CARICHE</span></button></div><div class="panel" id="panel"><h1>GALACTIC GRAND PRIX</h1><p>Un duello stellare a <b>3 giri</b>, sei caccia da combattimento e armi energetiche.<br>Abbatti i rivali con cannoni laser, missili a ricerca e impulsi EMP. Attraversa nebulose, campi di asteroidi e relitti di navi da guerra. Conquista il podio.</p><button id="start">INIZIA LA GARA</button></div></div>
 <div class="touch"><div class="touchgroup"><button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button></div><div class="touchgroup"><button data-key="ArrowDown">−</button><button data-key="ArrowUp">+</button></div></div>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script><script type="module">
 import * as THREE from 'three';
@@ -12,7 +12,7 @@ import { RenderPass } from 'https://unpkg.com/three@0.160.0/examples/jsm/postpro
 import { UnrealBloomPass } from 'https://unpkg.com/three@0.160.0/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'https://unpkg.com/three@0.160.0/examples/jsm/postprocessing/OutputPass.js';
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x02030a);scene.fog=new THREE.FogExp2(0x050817,.0018);
-const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.1,1800);
+const camera=new THREE.PerspectiveCamera(76,innerWidth/innerHeight,.1,2200);
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.28;renderer.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(renderer.domElement);
 const composer=new EffectComposer(renderer);composer.addPass(new RenderPass(scene,camera));const bloom=new UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),1.25,.72,.12);composer.addPass(bloom);composer.addPass(new OutputPass());
 scene.add(new THREE.HemisphereLight(0x9abaff,0x080b1b,1.35));const keyLight=new THREE.DirectionalLight(0xc9e7ff,2.4);keyLight.position.set(-80,120,70);keyLight.castShadow=true;scene.add(keyLight);
@@ -40,18 +40,47 @@ const portals=[portal(.19,0x18dfff,'HYPERLOOP 01'),portal(.47,0xff48b8,'WORMHOLE
 // Black holes with dark event horizons, accretion disks and orbiting plasma.
 function blackHole(t){const f=frameAt(t),g=new THREE.Group();g.position.copy(f.p).addScaledVector(f.right,28).addScaledVector(f.up,4);const hole=new THREE.Mesh(new THREE.SphereGeometry(8,64,48),new THREE.MeshBasicMaterial({color:0x000005}));g.add(hole);const disk=new THREE.Mesh(new THREE.TorusGeometry(13,2.4,24,128),new THREE.MeshStandardMaterial({color:0xff7a31,emissive:0xff3c0b,emissiveIntensity:3.2,metalness:.3,roughness:.25}));disk.rotation.x=Math.PI/2.5;g.add(disk);const disk2=new THREE.Mesh(new THREE.TorusGeometry(17,.55,12,128),new THREE.MeshBasicMaterial({color:0x56cfff}));disk2.rotation.x=Math.PI/2.5;g.add(disk2);const halo=new THREE.Mesh(new THREE.SphereGeometry(10,48,32),new THREE.MeshBasicMaterial({color:0x7347ff,transparent:true,opacity:.13,side:THREE.BackSide}));g.add(halo);const l=new THREE.PointLight(0xff612a,220,150);g.add(l);scene.add(g);return {g,disk,disk2,t}}
 const holes=[blackHole(.34),blackHole(.67),blackHole(.91)];
-// Player craft: a compact starfighter with swept wings, armored fuselage and twin plasma engines.
-const car=new THREE.Group();const carbon=new THREE.MeshPhysicalMaterial({color:0x07101f,metalness:.9,roughness:.2,clearcoat:1});const paint=new THREE.MeshPhysicalMaterial({color:0x087dff,metalness:.78,roughness:.17,clearcoat:1,emissive:0x002c72,emissiveIntensity:1.05});const glass=new THREE.MeshPhysicalMaterial({color:0x4feaff,metalness:.4,roughness:.06,transmission:.3,transparent:true,opacity:.86,emissive:0x073b55,emissiveIntensity:.45});
-function part(geo,material,pos,scale){const m=new THREE.Mesh(geo,material);m.position.set(...pos);if(scale)m.scale.set(...scale);m.castShadow=true;m.receiveShadow=true;car.add(m);return m}
-// Long pointed nose and layered fuselage.
-part(new THREE.ConeGeometry(.72,5.8,8),paint,[0,.72,-1.35],[1,1,.78]).rotation.x=-Math.PI/2;
-part(new THREE.BoxGeometry(1.12,.52,3.3),carbon,[0,.7,.45]);
-part(new THREE.SphereGeometry(.78,32,24),glass,[0,1.12,-.15],[.68,.46,1.18]);
-// Swept delta wings and stabilizers.
-for(const side of [-1,1]){const wing=part(new THREE.BufferGeometry(),paint,[0,0,0]);const shape=new THREE.Shape();shape.moveTo(0,0);shape.lineTo(side*4.9,1.1);shape.lineTo(side*3.1,2.55);shape.lineTo(side*.72,1.55);shape.closePath();const wingMesh=new THREE.Mesh(new THREE.ShapeGeometry(shape),carbon);wingMesh.rotation.x=-Math.PI/2;wingMesh.position.set(0,.52,.25);wingMesh.castShadow=true;car.add(wingMesh);const stripe=part(new THREE.BoxGeometry(.09,.07,2.25),new THREE.MeshBasicMaterial({color:side===-1?0x18eaff:0xff4bc4}),[side*2.7,.58,1.1]);stripe.rotation.y=side*.45;
-const nacelle=part(new THREE.CylinderGeometry(.42,.58,2.2,24),carbon,[side*1.45,.52,1.75]);nacelle.rotation.x=Math.PI/2;const engine=part(new THREE.CylinderGeometry(.29,.34,.12,24),new THREE.MeshBasicMaterial({color:0x6df7ff}),[side*1.45,.52,2.88]);engine.rotation.x=Math.PI/2;const glow=new THREE.PointLight(side<0?0x18dfff:0xff4bc4,55,28);glow.position.set(side*1.45,.55,3.1);car.add(glow)}
-for(const side of [-1,1]){const cannon=part(new THREE.CylinderGeometry(.09,.13,1.8,12),carbon,[side*.72,.55,-2.25]);cannon.rotation.x=Math.PI/2;const muzzle=part(new THREE.SphereGeometry(.15,12,8),new THREE.MeshBasicMaterial({color:0x9cfaff}),[side*.72,.55,-3.12]);const beam=new THREE.SpotLight(0xc9faff,420,150,Math.PI/10,.6,1);beam.position.set(side*.72,.58,-3.1);beam.target.position.set(side*.72,-.5,-95);car.add(beam,beam.target)}
-const under=new THREE.PointLight(0x00dfff,45,24);under.position.set(0,.1,0);car.add(under);scene.add(car);
+// Player craft: unmistakable four-engine space interceptor, viewed close from the chase camera.
+const car=new THREE.Group();
+const hullMat=new THREE.MeshPhysicalMaterial({color:0x9aa9bd,metalness:.88,roughness:.24,clearcoat:1});
+const darkMat=new THREE.MeshPhysicalMaterial({color:0x111c2c,metalness:.94,roughness:.2});
+const accentMat=new THREE.MeshStandardMaterial({color:0x263e59,metalness:.85,roughness:.28});
+const bluePaint=new THREE.MeshPhysicalMaterial({color:0x163f69,metalness:.85,roughness:.2,clearcoat:1});
+const canopyMat=new THREE.MeshPhysicalMaterial({color:0x0b253d,metalness:.7,roughness:.08,transparent:true,opacity:.94,clearcoat:1,emissive:0x063b63,emissiveIntensity:.65});
+function shipPart(geo,material,pos,scale,rot){const m=new THREE.Mesh(geo,material);m.position.set(...pos);if(scale)m.scale.set(...scale);if(rot)m.rotation.set(...rot);m.castShadow=true;m.receiveShadow=true;car.add(m);return m}
+// Long armored central fuselage, sharp nose and raised pilot canopy.
+shipPart(new THREE.CylinderGeometry(.42,.7,5.9,10),hullMat,[0,.15,-.45],[1,1,1],[Math.PI/2,0,0]);
+shipPart(new THREE.ConeGeometry(.48,2.7,10),hullMat,[0,.15,-4.55],[1,1,1],[Math.PI/2,0,0]);
+shipPart(new THREE.BoxGeometry(1.05,.34,2.8),darkMat,[0,-.02,1.35]);
+shipPart(new THREE.SphereGeometry(.72,32,20),canopyMat,[0,.72,-1.25],[.72,.5,1.12]);
+shipPart(new THREE.BoxGeometry(.07,.08,2.2),accentMat,[0,.75,-1.1]);
+// Four swept wing panels form a clear X-wing silhouette in the rear view.
+for(const side of [-1,1]){
+ for(const vertical of [-1,1]){
+  const shape=new THREE.Shape();
+  shape.moveTo(side*.38,0);
+  shape.lineTo(side*5.45,vertical*.42);
+  shape.lineTo(side*4.45,vertical*2.35);
+  shape.lineTo(side*1.05,vertical*1.55);
+  shape.closePath();
+  const panel=new THREE.Mesh(new THREE.ShapeGeometry(shape),bluePaint);
+  panel.rotation.x=-Math.PI/2;panel.position.set(0,.22,vertical*.15);panel.castShadow=true;panel.receiveShadow=true;car.add(panel);
+  const edge=shipPart(new THREE.BoxGeometry(.12,.09,2.1),accentMat,[side*4.8,.29,vertical*1.35],[1,1,1],[0,side*.18,0]);
+  const cannon=shipPart(new THREE.CylinderGeometry(.085,.12,2.25,12),darkMat,[side*5.05,.3,vertical*1.15-1.1],[1,1,1],[Math.PI/2,0,0]);
+  shipPart(new THREE.SphereGeometry(.16,12,8),new THREE.MeshBasicMaterial({color:0x8ffaff}),[side*5.05,.3,vertical*1.15-2.28]);
+  // Four bright ion engines, each with a luminous exhaust plume.
+  const ex=side*3.25, ez=vertical*1.18;
+  shipPart(new THREE.CylinderGeometry(.34,.48,2.1,20),darkMat,[ex,.28,ez+1.25],[1,1,1],[Math.PI/2,0,0]);
+  shipPart(new THREE.CylinderGeometry(.28,.31,.16,20),new THREE.MeshBasicMaterial({color:0x72eaff}),[ex,.28,ez+2.34],[1,1,1],[Math.PI/2,0,0]);
+  const flame=shipPart(new THREE.ConeGeometry(.31,2.5,16),new THREE.MeshBasicMaterial({color:0x19bfff,transparent:true,opacity:.42,depthWrite:false}),[ex,.28,ez+3.45],[1,1,1],[Math.PI/2,0,0]);
+  const glow=new THREE.PointLight(side<0?0x19bfff:0x64eaff,58,34);glow.position.set(ex,.35,ez+2.6);car.add(glow);
+ }
+}
+// Hull plating, dorsal sensor and colored identification lights.
+for(let i=0;i<7;i++)shipPart(new THREE.BoxGeometry(.72,.055,.12),accentMat,[0,.39,-2.5+i*.62]);
+shipPart(new THREE.CylinderGeometry(.12,.18,.72,12),darkMat,[0,.58,1.9]);
+shipPart(new THREE.SphereGeometry(.2,16,12),new THREE.MeshBasicMaterial({color:0xff4b9b}),[0,1.0,1.9]);
+const under=new THREE.PointLight(0x00cfff,55,30);under.position.set(0,-.35,.2);car.add(under);scene.add(car);
 // Cockpit chase camera and dynamic lens flare streaks.
 const streaks=[];for(let i=0;i<55;i++){const m=new THREE.Mesh(new THREE.BoxGeometry(.025,.025,rand(3,12)),new THREE.MeshBasicMaterial({color:i%2?0x28cfff:0x995cff,transparent:true,opacity:0}));scene.add(m);streaks.push(m)}
 const keys={};addEventListener('keydown',e=>{keys[e.key]=true;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' '].includes(e.key))e.preventDefault();if(e.key==='Enter'&&!running)start()});addEventListener('keyup',e=>keys[e.key]=false);document.querySelectorAll('[data-key]').forEach(b=>{const k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});['pointerup','pointercancel','pointerleave'].forEach(v=>b.addEventListener(v,()=>keys[k]=false))});
@@ -81,7 +110,7 @@ function updateShots(list){for(let i=list.length-1;i>=0;i--){const q=list[i];q.l
 updateShots(shots);updateShots(missileShots);
 for(let i=effects.length-1;i>=0;i--){const e=effects[i];e.life-=dt;if(e.emp){e.g.scale.setScalar(1+(1-e.life)*75);e.g.material.opacity=Math.max(0,e.life)}else e.g.children.forEach(m=>{m.position.addScaledVector(m.userData.v||new THREE.Vector3(),dt);m.material.opacity=Math.max(0,e.life)});if(e.life<=0){scene.remove(e.g);effects.splice(i,1)}}
 for(const r of racers){if(r.alive&&car.position.distanceTo(r.mesh.position)<3.1){health--;burst(r.mesh.position,0xff3355);r.progress=(s+.12)%1;r.lane=rand(-5,5);if(health<=0){finish();$('panel').innerHTML='<h1>VEICOLO DISTRUTTO</h1><p>Eliminato al giro '+Math.min(3,lap+1)+'. Punteggio '+score+'.</p><button id="again">RIPROVA</button>';$('panel').style.display='block';$('again').onclick=start}else updateRaceHud()}}
-const camPos=pos.clone().addScaledVector(f.tangent,-5.9).addScaledVector(f.up,2.25).addScaledVector(f.right,-steer*1.25);camera.position.lerp(camPos,1-Math.exp(-6.5*dt));const look=pos.clone().addScaledVector(f.tangent,27).addScaledVector(f.up,.75);camera.lookAt(look);camera.fov=THREE.MathUtils.damp(camera.fov,boost?96:82,4.2,dt);camera.updateProjectionMatrix();
+const camPos=pos.clone().addScaledVector(f.tangent,-8.2).addScaledVector(f.up,3.05).addScaledVector(f.right,-steer*1.25);camera.position.lerp(camPos,1-Math.exp(-6.5*dt));const look=pos.clone().addScaledVector(f.tangent,14).addScaledVector(f.up,.45);camera.lookAt(look);camera.fov=THREE.MathUtils.damp(camera.fov,boost?101:76,4.2,dt);camera.updateProjectionMatrix();
 for(const p of portals){const d=Math.abs(p.t-s);p.group.children.forEach((o,i)=>{if(o.isMesh&&o.geometry.type==='TorusGeometry')o.rotation.z=clock*(i%2?-.7:.9)});if(d<.003)score+=250}
 holes.forEach(h=>{h.disk.rotation.z+=dt*.8;h.disk2.rotation.z-=dt*.55;h.g.rotation.y+=dt*.08});
 streaks.forEach((m,i)=>{m.material.opacity=boost?Math.min(.9,(speed-220)/260):0;const a=clock*2+i*2.4;m.position.copy(camera.position).add(new THREE.Vector3(Math.sin(a)*rand(5,16),Math.cos(a*1.3)*rand(2,8),-rand(10,65)));m.quaternion.copy(camera.quaternion)});
